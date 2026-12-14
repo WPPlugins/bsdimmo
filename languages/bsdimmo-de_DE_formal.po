@@ -1,0 +1,616 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BSDimmo\n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: bsdimmo\n"
+
+# Post type & taxonomies
+msgid "Properties"
+msgstr "Immobilien"
+
+msgid "Property"
+msgstr "Immobilie"
+
+msgid "Add New Property"
+msgstr "Neue Immobilie hinzufügen"
+
+msgid "Edit Property"
+msgstr "Immobilie bearbeiten"
+
+msgid "View Property"
+msgstr "Immobilie ansehen"
+
+msgid "Search Properties"
+msgstr "Immobilien durchsuchen"
+
+msgid "No properties found"
+msgstr "Keine Immobilien gefunden"
+
+msgid "All Properties"
+msgstr "Alle Immobilien"
+
+msgid "Marketing Types"
+msgstr "Vermarktungsarten"
+
+msgid "Marketing Type"
+msgstr "Vermarktungsart"
+
+msgid "Property Types"
+msgstr "Objektarten"
+
+msgid "Property Type"
+msgstr "Objektart"
+
+msgid "Locations"
+msgstr "Orte"
+
+msgid "Location"
+msgstr "Ort"
+
+# Admin
+msgid "Import"
+msgstr "Import"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Upload"
+msgstr "Upload"
+
+msgid "The file is too large for the upload. Ask your host to raise the upload limit."
+msgstr "Die Datei ist zu groß für den Upload. Bitten Sie Ihren Hoster, das Upload-Limit zu erhöhen."
+
+msgid "The upload failed."
+msgstr "Der Upload ist fehlgeschlagen."
+
+msgid "Please upload a ZIP file (OpenImmo export)."
+msgstr "Bitte eine ZIP-Datei (OpenImmo-Export) hochladen."
+
+msgid "Upload OpenImmo ZIP"
+msgstr "OpenImmo-ZIP hochladen"
+
+msgid "Maximum file size: %s."
+msgstr "Maximale Dateigröße: %s."
+
+msgid "Automatic import via FTP from your real estate software is available in BSDimmo Pro."
+msgstr "Den automatischen Import per FTP aus Ihrer Makler-Software gibt es in BSDimmo Pro."
+
+msgid "Log"
+msgstr "Protokoll"
+
+msgid "No imports yet."
+msgstr "Noch keine Importe."
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "You are not allowed to do this."
+msgstr "Keine Berechtigung."
+
+# Blocks
+msgid "Property list"
+msgstr "Immobilienliste"
+
+msgid "Properties with search and pagination; optionally pre-filtered."
+msgstr "Immobilien mit Suche und Seitenzahlen; optional vorgefiltert."
+
+msgid "Property teaser"
+msgstr "Immobilien-Teaser"
+
+msgid "The newest properties as cards, e.g. for the home page."
+msgstr "Die neuesten Immobilien als Karten, z. B. für die Startseite."
+
+msgid "Property search"
+msgstr "Immobiliensuche"
+
+msgid "Search form that opens the property overview."
+msgstr "Suchformular, das die Immobilien-Übersicht öffnet."
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Properties per page"
+msgstr "Objekte pro Seite"
+
+msgid "Show search form"
+msgstr "Suchformular anzeigen"
+
+msgid "Number of properties"
+msgstr "Anzahl Objekte"
+
+msgid "Phone"
+msgstr "Telefon"
+
+# Sorting
+msgid "Newest first"
+msgstr "Neueste zuerst"
+
+msgid "Price ascending"
+msgstr "Preis aufsteigend"
+
+msgid "Price descending"
+msgstr "Preis absteigend"
+
+msgid "Largest area"
+msgstr "Größte Fläche"
+
+# Features
+msgid "Fitted kitchen"
+msgstr "Einbauküche"
+
+msgid "Suitable for flat sharing"
+msgstr "WG-geeignet"
+
+msgid "Guest toilet"
+msgstr "Gäste-WC"
+
+msgid "Cellar"
+msgstr "Keller"
+
+msgid "Lift"
+msgstr "Fahrstuhl"
+
+msgid "Garden use"
+msgstr "Gartennutzung"
+
+msgid "Barrier-free"
+msgstr "Barrierefrei"
+
+msgid "Wheelchair accessible"
+msgstr "Rollstuhlgerecht"
+
+msgid "Fireplace"
+msgstr "Kamin"
+
+msgid "Air conditioning"
+msgstr "Klimaanlage"
+
+msgid "Conservatory"
+msgstr "Wintergarten"
+
+msgid "Storage room"
+msgstr "Abstellraum"
+
+msgid "Bicycle room"
+msgstr "Fahrradraum"
+
+msgid "Laundry/drying room"
+msgstr "Wasch-/Trockenraum"
+
+msgid "Cable/satellite TV"
+msgstr "Kabel/Sat-TV"
+
+msgid "Kitchenette"
+msgstr "Teeküche"
+
+msgid "Furnished"
+msgstr "Möbliert"
+
+msgid "Listed building"
+msgstr "Denkmal"
+
+msgid "Central heating"
+msgstr "Zentralheizung"
+
+msgid "Underfloor heating"
+msgstr "Fußbodenheizung"
+
+msgid "District heating"
+msgstr "Fernwärme"
+
+msgid "Self-contained heating"
+msgstr "Etagenheizung"
+
+msgid "Underground parking"
+msgstr "Tiefgarage"
+
+msgid "Garage"
+msgstr "Garage"
+
+msgid "Carport"
+msgstr "Carport"
+
+msgid "Parking space"
+msgstr "Stellplatz"
+
+msgid "Open kitchen"
+msgstr "Offene Küche"
+
+msgid "Pantry kitchen"
+msgstr "Pantryküche"
+
+msgid "Passenger lift"
+msgstr "Personenaufzug"
+
+msgid "Goods lift"
+msgstr "Lastenaufzug"
+
+msgid "Bathtub"
+msgstr "Badewanne"
+
+msgid "Shower"
+msgstr "Dusche"
+
+msgid "Bathroom with window"
+msgstr "Bad mit Fenster"
+
+msgid "Tiles"
+msgstr "Fliesen"
+
+msgid "Parquet"
+msgstr "Parkett"
+
+msgid "Laminate"
+msgstr "Laminat"
+
+msgid "Floorboards"
+msgstr "Dielen"
+
+msgid "Balcony"
+msgstr "Balkon"
+
+msgid "Terrace"
+msgstr "Terrasse"
+
+# Prices
+msgid "For sale"
+msgstr "Zum Kauf"
+
+msgid "For rent"
+msgstr "Zur Miete"
+
+msgid "Purchase price"
+msgstr "Kaufpreis"
+
+msgid "Net rent"
+msgstr "Kaltmiete"
+
+msgid "Total rent"
+msgstr "Warmmiete"
+
+msgid "Price"
+msgstr "Preis"
+
+msgid "on request"
+msgstr "auf Anfrage"
+
+# Terms created by the import
+msgid "Buy"
+msgstr "Kauf"
+
+msgid "Rent"
+msgstr "Miete"
+
+msgid "Ground lease"
+msgstr "Erbpacht"
+
+msgid "Leasing"
+msgstr "Leasing"
+
+msgid "Room"
+msgstr "Zimmer"
+
+msgid "Apartment"
+msgstr "Wohnung"
+
+msgid "House"
+msgstr "Haus"
+
+msgid "Plot"
+msgstr "Grundstück"
+
+msgid "Office/Practice"
+msgstr "Büro/Praxis"
+
+msgid "Retail"
+msgstr "Einzelhandel"
+
+msgid "Hospitality"
+msgstr "Gastgewerbe"
+
+msgid "Hall/Warehouse/Production"
+msgstr "Halle/Lager/Produktion"
+
+msgid "Agriculture and forestry"
+msgstr "Land- und Forstwirtschaft"
+
+msgid "Other"
+msgstr "Sonstige"
+
+msgid "Leisure property"
+msgstr "Freizeitimmobilie"
+
+msgid "Investment property"
+msgstr "Zinshaus/Renditeobjekt"
+
+# Import log
+msgid "Another import is running. Please try again later."
+msgstr "Es läuft bereits ein Import. Bitte später erneut versuchen."
+
+msgid "Done: %1$d new, %2$d updated, %3$d deleted."
+msgstr "Fertig: %1$d neu, %2$d aktualisiert, %3$d gelöscht."
+
+msgid "Cannot open the ZIP file %s."
+msgstr "ZIP-Datei kann nicht geöffnet werden: %s"
+
+msgid "No XML file found in the ZIP."
+msgstr "Keine XML-Datei im ZIP gefunden."
+
+msgid "The XML file %s cannot be read."
+msgstr "XML-Datei ist nicht lesbar: %s"
+
+msgid "Skipped a property without an object number."
+msgstr "Objekt ohne Objektnummer übersprungen."
+
+msgid "Property %1$s: %2$s"
+msgstr "Objekt %1$s: %2$s"
+
+msgid "%1$s in %2$s"
+msgstr "%1$s in %2$s"
+
+msgid "Image %s is missing in the ZIP."
+msgstr "Bild %s fehlt im ZIP."
+
+msgid "Image %1$s could not be added: %2$s"
+msgstr "Bild %1$s konnte nicht übernommen werden: %2$s"
+
+# Key facts box
+msgid "Prices"
+msgstr "Preise"
+
+msgid "Purchase price (€)"
+msgstr "Kaufpreis (€)"
+
+msgid "Net rent (€)"
+msgstr "Kaltmiete (€)"
+
+msgid "Total rent (€)"
+msgstr "Warmmiete (€)"
+
+msgid "Service charges (€)"
+msgstr "Nebenkosten (€)"
+
+msgid "Heating costs (€)"
+msgstr "Heizkosten (€)"
+
+msgid "Maintenance fee (€/month)"
+msgstr "Hausgeld (€/Monat)"
+
+msgid "Deposit (€)"
+msgstr "Kaution (€)"
+
+msgid "Commission"
+msgstr "Provision"
+
+msgid "Areas & property"
+msgstr "Flächen & Objekt"
+
+msgid "Living area (m²)"
+msgstr "Wohnfläche (m²)"
+
+msgid "Usable area (m²)"
+msgstr "Nutzfläche (m²)"
+
+msgid "Plot (m²)"
+msgstr "Grundstück (m²)"
+
+msgid "Rooms"
+msgstr "Zimmer"
+
+msgid "Balconies"
+msgstr "Balkone"
+
+msgid "Year built"
+msgstr "Baujahr"
+
+msgid "Floor (0 = ground floor)"
+msgstr "Etage (0 = EG)"
+
+msgid "Floors in the building"
+msgstr "Etagen im Haus"
+
+msgid "Available from"
+msgstr "Verfügbar ab"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Street"
+msgstr "Straße"
+
+msgid "House number"
+msgstr "Hausnummer"
+
+msgid "Postcode"
+msgstr "PLZ"
+
+msgid "Town"
+msgstr "Ort"
+
+msgid "Show the address on the website"
+msgstr "Adresse auf der Website zeigen"
+
+msgid "Contact person"
+msgstr "Ansprechpartner"
+
+msgid "First name"
+msgstr "Vorname"
+
+msgid "Last name"
+msgstr "Name"
+
+msgid "Company"
+msgstr "Firma"
+
+msgid "Email (recipient of enquiries)"
+msgstr "E-Mail (Empfänger der Anfragen)"
+
+msgid "Energy certificate"
+msgstr "Energieausweis"
+
+msgid "Certificate type"
+msgstr "Ausweistyp"
+
+msgid "Final energy demand (kWh/(m²·a))"
+msgstr "Endenergiebedarf (kWh/(m²·a))"
+
+msgid "Energy consumption (kWh/(m²·a))"
+msgstr "Energieverbrauchkennwert (kWh/(m²·a))"
+
+msgid "Efficiency class"
+msgstr "Effizienzklasse"
+
+msgid "Energy source"
+msgstr "Energieträger"
+
+msgid "Valid until"
+msgstr "Gültig bis"
+
+msgid "Energy demand certificate"
+msgstr "Bedarfsausweis"
+
+msgid "Energy consumption certificate"
+msgstr "Verbrauchsausweis"
+
+msgid "Key facts"
+msgstr "Eckdaten"
+
+msgid "Imported from your real estate software (object no. %s). Changes made here apply until the next import of this property overwrites them. To change data permanently, edit it in your real estate software."
+msgstr "Importiert aus der Makler-Software (Objekt-Nr. %s). Änderungen hier gelten bis zum nächsten Import dieses Objekts – der überschreibt sie. Dauerhaft ändern Sie Daten in der Makler-Software."
+
+msgid "Set the marketing type and property type in the sidebar, the description in the content area."
+msgstr "Vermarktungsart und Objektart stellen Sie in der Seitenleiste ein, die Beschreibung im Inhaltsbereich."
+
+# Frontend
+msgid "Current offers"
+msgstr "Aktuelle Angebote"
+
+msgid "Living area"
+msgstr "Wohnfläche"
+
+msgid "Area"
+msgstr "Fläche"
+
+msgid "Ground floor"
+msgstr "EG"
+
+msgid "Floor %d"
+msgstr "%d. OG"
+
+msgid "%1$s of %2$s"
+msgstr "%1$s von %2$s"
+
+msgid "Service charges"
+msgstr "Nebenkosten"
+
+msgid "Heating costs"
+msgstr "Heizkosten"
+
+msgid "Maintenance fee"
+msgstr "Hausgeld"
+
+msgid "%s / month"
+msgstr "%s / Mon."
+
+msgid "Deposit"
+msgstr "Kaution"
+
+msgid "Floor"
+msgstr "Etage"
+
+msgid "Object no."
+msgstr "Objekt-Nr."
+
+msgid "Final energy"
+msgstr "Endenergie"
+
+msgid "Features in detail"
+msgstr "Ausstattung im Detail"
+
+msgid "Neighbourhood"
+msgstr "Lage"
+
+msgid "Other information"
+msgstr "Sonstiges"
+
+msgid "Previous image"
+msgstr "Vorheriges Bild"
+
+msgid "Next image"
+msgstr "Nächstes Bild"
+
+msgid "Image %d"
+msgstr "Bild %d"
+
+msgid "Description"
+msgstr "Objektbeschreibung"
+
+msgid "Features"
+msgstr "Ausstattung"
+
+msgid "Request a viewing"
+msgstr "Besichtigung anfragen"
+
+msgid "Call: %s"
+msgstr "Anrufen: %s"
+
+msgid "Your contact person"
+msgstr "Ihr Ansprechpartner"
+
+msgid "Back to overview"
+msgstr "Zurück zur Übersicht"
+
+msgid "We currently have no properties matching your search. Please broaden your search criteria."
+msgstr "Zu Ihrer Suche haben wir aktuell keine passenden Objekte. Bitte erweitern Sie die Suchkriterien."
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "View all properties"
+msgstr "Alle Angebote ansehen"
+
+msgid "%s property"
+msgid_plural "%s properties"
+msgstr[0] "%s Objekt"
+msgstr[1] "%s Objekte"
+
+# Search form
+msgid "Refine search"
+msgstr "Suche eingrenzen"
+
+msgid "Reset"
+msgstr "Zurücksetzen"
+
+msgid "Marketing"
+msgstr "Vermarktung"
+
+msgid "Property type"
+msgstr "Objektart"
+
+msgid "All property types"
+msgstr "Alle Objektarten"
+
+msgid "All locations"
+msgstr "Alle Orte"
+
+msgid "Sort by"
+msgstr "Sortierung"
+
+msgid "Rooms from"
+msgstr "Zimmer ab"
+
+msgid "any"
+msgstr "egal"
+
+msgid "Price up to (€)"
+msgstr "Preis bis (€)"
+
+msgid "Area from (m²)"
+msgstr "Fläche ab (m²)"
+
+msgid "Show properties"
+msgstr "Objekte anzeigen"
